@@ -8,7 +8,7 @@ const AutomotiveProfitability = () => {
 <div className={style.flexImageBox}>
   <img src="https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/automotive-profitability.svg" alt="automotive-profitability"/>
 </div>
-<div className={`${style.spacingRight} ${style.flexContentWrap}`}>
+<div className={`${style.spacingRight} ${style.flexContentWrap} bottomSpaceParagraph`}>
 <h4>Strategic</h4>
 <h3>Expense and  </h3>
 <h2>Profitability Tracking</h2>

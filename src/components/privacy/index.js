@@ -1,15 +1,8 @@
-// import { useState, useEffect } from 'react';  
 import "./style.css";
-import React, { useState, useEffect, useRef } from "react";
-// import { Helmet } from "react-helmet-async";
-// import { Link as ScrollLink, animateScroll as scroll } from "react-scroll";
+import React from "react";
 import Link from "next/link";
-// import StickyBox from "react-sticky-box";
-// import MiddleSection from "./privacy-middle-section";
-// import style from './privacy-module.module.scss';
 import NewsSchema from "../blog/news-schema";
 const arrowIconBack = "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/arrowIconBack.svg";
-// import '../App.css'
 
 const PrivacyComponent = () => {
  const breadcrumbList = {
@@ -56,7 +49,7 @@ const article =  {
                  <p className="tos-section-headingF" id="section1">
                    meMate
                  </p>
-                <h1 className="blackH1Tag">Privacy Policy</h1>
+                <h1 className="blackH1Tag smokeyGradient1">Privacy Policy</h1>
              </div>
              </div>
       {/* <MiddleSection /> */}

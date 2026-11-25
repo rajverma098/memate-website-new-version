@@ -105,8 +105,8 @@ const WorkTabs = (props) => {
       <svg
         width={1100}
         height={500}
+        viewBox="0 0 1100 400"
         xmlns="http://www.w3.org/2000/svg"
-        viewBox="0 0 1100 500"
         preserveAspectRatio="xMidYMid meet"
         {...props}
         style={{ width: "100%", height: "auto", display: "block" }}

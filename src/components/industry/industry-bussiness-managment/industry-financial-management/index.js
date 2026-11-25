@@ -5,7 +5,7 @@ const FinanicalManagement = () => {
   return (
 <>
 <div className={`${style.flexboxWrap} ${style.bgContentWrap} ${style.sectionTopSpace}`}>
-<div className={`${style.spacingLeft} ${style.flexContentWrap}`}>
+<div className={`${style.spacingLeft} ${style.flexContentWrap} bottomSpaceParagraph`}>
 <h4>Powerful and simple</h4>
 <h3>Simplified </h3>
 <h2>Financial Management</h2>

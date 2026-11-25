@@ -4,8 +4,18 @@ html,
 body {
   margin: 0;
   padding: 0;
+  font-family: 'Inter';
+  font-weight: 360;
 }
-
+.bottomSpaceParagraph {
+    padding-bottom: 52px;
+}
+.suitable-tender-wrapper1 {
+    margin-top: 0px !important;
+}
+.suitable-tender-wrapper1 .content-wrapper {
+    min-width: 50%;
+}
 #smooth-wrapper {
   width: 100%;
   overflow: hidden;
@@ -254,6 +264,9 @@ blockquote.blockquoteLayout {
     margin-top: 204px !important;
     margin-bottom: 0 !important;
 }
+p.breaker {
+    margin-top: 10px;
+}
 .intro-sticky12 {
     justify-content: center;
     align-items: center;
@@ -269,7 +282,8 @@ blockquote.blockquoteLayout {
 .p-dialog {
     border: 0;
     border-radius: 6px;
-    box-shadow: 0 0px 0px #0000004d;
+    box-shadow: 0 6px 20px #0000004d;
+    background: #fff;
 }
 .parentSingleBlogMemate a {
     color: #1cb3fe !important;
@@ -454,7 +468,7 @@ span.ssMDFont {
   .intro-sticky {
     align-items: center;
     display: flex;
-    height: 800px;
+    height: 835px;
     justify-content: center;
     overflow: hidden;
     position: sticky;
@@ -483,7 +497,7 @@ span.ssMDFont {
 }
 
 
-} */
+} */ 
 
 @media screen and (max-width: 1500px) {
 .heroBannerHomePage:before {
@@ -498,6 +512,22 @@ span.ssMDFont {
 @media screen and (max-width: 767px) {
     .get-started-wrapper {
     height: auto;
+}
+.contentFlexMobile {
+    text-align: center;
+}
+.industry-crousel-heading {
+    font-size: 26px;
+    line-height: 37px;
+}
+.industry-crousel-wrapper {
+    padding: 64px 3px;
+}
+.salesfeaturesWrapper {
+    padding: 62.5px 4px 0;
+}
+.sales-component-feature-wrapperF {
+    margin-top: 0 !important;
 }
 .results-area .value-block b, .results-area .value-block h2 span {
     letter-spacing: 0;

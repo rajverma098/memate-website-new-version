@@ -61,8 +61,9 @@ const SliderStories = () => {
           {
             breakpoint: 768, 
             settings: {
-              slidesToShow: 2,
-              slidesToScroll: 2,
+              slidesToShow: 1,
+              slidesToScroll: 1,
+              centerPadding: "15px",
             }
           },
           {
@@ -70,6 +71,7 @@ const SliderStories = () => {
             settings: {
               slidesToShow: 1,
               slidesToScroll: 1,
+              centerPadding: "50px",
             }
           }
         ]

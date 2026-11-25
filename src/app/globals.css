@@ -205,13 +205,12 @@ padding-right:0px;
   font-family: 'sequel_sans_semi_bold_head' !important;
 }
 .sales-component-featureF span {
-    padding-right: 10px;
+    padding-right: 0px;
     text-align: center;
     font-size: 72px;
     font-style: normal;
     font-weight: 420;
     line-height: 80px;
-    letter-spacing: -2.16px;
     font-family: 'sequel_sans_semi_bold_disp' !important;
 }
 
@@ -593,6 +592,12 @@ padding-right:0px;
       display: flex;
       flex-direction: column-reverse;
   }
+  .sales-component-featureF {
+    min-height: auto !important;
+}
+  .sales-component-contentF {
+    padding: 0 3px;
+}
   .sales-process-optimization-wrapper {
       gap: 15px;
   }
@@ -686,8 +691,9 @@ letter-spacing: 0;
 .sales-component-contentF span b{
 text-align: center;
 line-height: 130%;
-color: #000000;
-font-size:18px;
+color: #111;
+font-family: 'inter' !important;
+font-size:20px;
 font-style: normal;
 font-weight: 360;
 letter-spacing: 0;

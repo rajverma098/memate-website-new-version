@@ -100,6 +100,7 @@
     font-size: 13px;
     line-height: 100%;
     font-weight: 700;
+    font-family: 'Inter' !important;
 }
 .topLeftLayers .demo-bubble span {
     color: #fff;
@@ -152,15 +153,18 @@
     display: block;
     line-height: 100%;
     margin-bottom: 3px;
+    font-family: 'Inter' !important;
 }
 .topLeftLayers .enquiry-value {
   display: flex;
   align-items: center;
   gap: 5px;
+  font-family: 'Inter' !important;
 }
 .topLeftLayers .enquiry-value strong {
     color: #FF971F;
     font-size: 23px;
+    font-family: 'Inter' !important;
 }
 .topLeftLayers .enquiry-value small {
   color: #667085;
@@ -211,6 +215,7 @@
     display: block;
     line-height: 100%;
     margin-bottom: 3px;
+    font-family: 'Inter' !important;
 }
 
 .bottomRightLayers .payment-card strong {
@@ -218,6 +223,7 @@
   margin-top: 1px;
   color: #17B26A;
   font-size: 24px;
+  font-family: 'Inter' !important;
 }
 .bottomRightLayers .job-completed {
     z-index: 15;
@@ -234,6 +240,7 @@
     bottom: 52px;
     left: 170px;
     box-shadow: 0 7px 20px #13b86b33;
+    font-family: 'Inter' !important;
 }
 .bottomRightLayers .check-icon {
   display: flex;

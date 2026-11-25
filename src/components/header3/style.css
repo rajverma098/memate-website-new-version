@@ -247,7 +247,7 @@
   align-items: center;
 }
 
-.navbar-log-in::before {
+.navbar-log-in::before { 
   content: "";
   position: absolute;
   top: 0;

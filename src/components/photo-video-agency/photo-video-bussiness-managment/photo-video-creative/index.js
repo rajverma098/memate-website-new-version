@@ -6,7 +6,7 @@ const PhotoCreative = () => {
 <>
 
 <div className={`${style.flexboxWrap} ${style.dubleimages} ${style.flexboxWrapstyle} ${style.bgContentWrap} ${style.sectionTopSpace}`}>
-<div className={`${style.spacingLeft} ${style.flexContentWrap}`}>
+<div className={`${style.spacingLeft} ${style.flexContentWrap} bottomSpaceParagraph`}>
 <h4>Intelligent</h4>
 <h3>Creative</h3>
 <h2>Calculators </h2>

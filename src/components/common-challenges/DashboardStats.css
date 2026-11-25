@@ -48,12 +48,17 @@
     font-weight: 400;
     color: #344054;
     color: var(--Gray-600, #344054);
-    font-size: 9px;
-    letter-spacing: -.154px;
+    font-size: 12px;
+    letter-spacing: 0px;
     line-height: 20px;
 }
 .dashboard-wrapper .stat-title.small {
-    font-size: 9px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    width: 89px;
+    font-size: 12px;
+    overflow: hidden;
+    margin: 0 auto;
 }
 .dashboard-wrapper .number-box {
   width: 92px;
@@ -182,13 +187,13 @@
     color: #29292b;
     letter-spacing: 0;
     padding: 0;
-    font-size: 24px;
+    font-size: 20px;
     font-style: normal;
     font-weight: 360;
-    line-height: 32px;
+    line-height: 27px;
     position: absolute;
     bottom: 35px;
-    font-family: 'sequel_sans_roman_head' !important;
+    font-family: Inter !important;
 }
 .dashboard-wrapper .bottom-grid .stat-amount span, .dashboard-wrapper .bottom-grid .stat-amount {
     opacity: 0.6;

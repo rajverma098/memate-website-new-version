@@ -264,19 +264,18 @@ ul.tab-list li p {
   justify-content: center;
   margin-left: 0px;
 }
-
+.boxButtonGapSpace .gridButtonStyle {
+    gap: 0;
+}
 .boxCenterMode span {
-  margin-top: 7px;
-  display: inline-block;
-  color: #757b8a;
-  text-align: center;
-  font-size: 16px;
-  font-style: normal;
-  font-weight: 415;
-  line-height: 20px;
-  font-family: "sequel_sans" !important;
-  margin: 0;
-  /* margin-top: 8px; */
+    color: #757b8a;
+    text-align: center;
+    margin: 0;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px;
+    font-family: Inter !important;
 }
 .large-image-container {
   text-align: center;
@@ -487,16 +486,16 @@ and (max-width: 1366px){
   .large-image-container {
     width: 100% !important;
 }
-  span.gradientAnimenate {
+  /* span.gradientAnimenate {
     font-size: 40px !important;
-}
+} */
 .replace-text{
   padding-bottom: 0px;
 }
   .application-heading h3 {
     font-size: 24px;
     line-height: 30px;
-    letter-spacing: -1px;
+    letter-spacing: 0px;
   }
   .gridboxstreamline.item1 {
     margin-bottom: 0;

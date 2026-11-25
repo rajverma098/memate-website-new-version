@@ -464,16 +464,14 @@ ul.tab-list li p {
 
 .boxCenterMode span {
   margin-top: 7px;
-  display: inline-block;
-  color: #757b8a;
-  text-align: center;
-  font-size: 16px;
-  font-style: normal;
-  font-weight: 415;
-  line-height: 20px;
-  font-family: "sequel_sans" !important;
-  margin: 0;
-  /* margin-top: 8px; */
+     color: #757b8a;
+    text-align: center;
+    margin: 0;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px;
+    font-family: Inter !important;
 }
 .large-image-container {
   text-align: center;

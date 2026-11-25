@@ -13,22 +13,10 @@ const SuccessStories = () => {
    <>
     <div className="slider-section1 slider-section1FF" >
       <div className="success-stories1 success-stories1Bottom">
-        <div className="bottom-management" data-aos="fade-up"
-        data-aos-offset="50"
-        data-aos-delay="50"
-        data-aos-duration="2800"
-        data-aos-mirror="true"
-        data-aos-once="false"
-        data-aos-anchor-placement="top-bottom">
+        <div className="bottom-management">
           <div className="SStoriesHead sequel_sans">Success Stories</div>
           <p>Here are a few stories from Australian companies using meMate <br /> and how it has worked for them.</p>
-          <div className="request-btn request-btn-center" data-aos="fade-up"
-          data-aos-offset="50"
-          data-aos-delay="50"
-          data-aos-duration="1000"
-          data-aos-mirror="true"
-          data-aos-once="false"
-          data-aos-anchor-placement="top-bottom">
+          <div className="request-btn request-btn-center boxButtonGapSpace">
             <DarkMemateBlackBut
       link2="/customer-stories"
       buttonTextlight="Real Examples"
@@ -40,7 +28,7 @@ const SuccessStories = () => {
        
           {/* <Link to="/customer-stories"><button>All Stories</button></Link> */}
         </div>
-        <SliderStories />
+        <SliderStories /> 
       </div>
     </div>
    </>

@@ -8,7 +8,7 @@ const ElectronicDifference = () => {
 <div className={`${style.flexImageBox} ${style.spacingLeft}`}>
   <img src="https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/Messages.svg" alt="Messages"/>
 </div>
-<div className={`${style.spacingRight} ${style.flexContentWrap}`}>
+<div className={`${style.spacingRight} ${style.flexContentWrap} bottomSpaceParagraph`}>
 <h4>Seamless</h4>
 <h3>Seamless</h3>
 <h2>Communication 

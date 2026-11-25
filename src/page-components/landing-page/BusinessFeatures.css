@@ -1,6 +1,10 @@
 .business-features {
     width: 100%;
-    padding: 96px 30px 24px;
+    padding: 0 30px 24px;
+    background: #ffffff00;
+    margin-top: -20px;
+    position: relative;
+    z-index: 1;
 }
 .business-features__container {
     grid-template-columns: repeat(3, 1fr);
@@ -34,7 +38,9 @@
 @media (max-width: 767px) {
   .business-features {
     padding: 35px 20px;
+    margin-top: -31px;
   }
+  
   .business-feature__title {
     letter-spacing: 0;
     margin: 0 0 8px;

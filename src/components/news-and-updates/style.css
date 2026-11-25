@@ -21,16 +21,16 @@
     text-align: center;
 }
 .ArticleHome .section-header p {
-    letter-spacing: -0.5px;
     text-align: center;
-    color: #888e9e;
+    color: #757b8a;
     margin: 0;
-    font-size: 24px;
+    font-size: 20px;
     font-weight: 360;
     display: inline-block;
     line-height: 130%;
-font-family: 'Inter' !important;
+    font-family: 'Inter' !important;
     max-width: 100%;
+    max-width: 690px;
 }
 .sliderSectionShadowl {
   background: url(https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/newsshadow.png) no-repeat;
@@ -149,11 +149,11 @@ font-family: 'Inter' !important;
 /* changed */
 .NewsflexWrap .textBox span {
   color: #888E9E;
-  font-size: 12px;
+  font-size: 14px;
   font-style: normal;
-  font-weight: 100;
+  font-weight: 400;
   line-height: 140%;
-  font-family: 'sequel_sans_roman_head' !important;
+ font-family: Inter !important;
 }
 .NewsflexWrap .textBox .postH2Title a {
     color: #29292b;
@@ -208,11 +208,11 @@ font-family: 'Inter' !important;
 
 .softwareWrp li span {
     color: #888e9e;
-    font-size: 12px;
+    font-size: 14px;
     font-style: normal;
-    font-weight: 100;
+    font-weight: 400;
     line-height: 140%;
-    font-family: 'sequel_sans_roman_head' !important;
+   font-family: Inter !important;
 }
 
 @media only screen 

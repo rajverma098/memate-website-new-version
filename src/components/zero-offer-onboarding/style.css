@@ -281,14 +281,17 @@ font-family: 'sequel_sans'!important;
 .sab-heading p {
   max-width: 535px;
   color: #FFF;
-  font-family: 'sequel_sans_roman_head' !important;
-  font-size: 24px;
+  font-family: Inter !important; 
+  font-size: 20px;
   font-style: normal;
-  font-weight: 100;
+ font-weight: 360;
   line-height: 32px;
   letter-spacing: 0;
   margin: 0 auto 17px;
   text-align: center;
+}
+.sequel_sans_semi_bold_head1 {
+    font-weight: 600;
 }
 .butcontainerzero a {
     margin: 0 8px;

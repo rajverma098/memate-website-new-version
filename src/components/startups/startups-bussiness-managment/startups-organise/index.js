@@ -9,7 +9,7 @@ const StartupsOrganise = () => {
   <img src="https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/startups-organise.svg" alt="startups-organise"/>
 
 </div>
-<div className={`${style.flexContentWrap} ${style.spacingRight}`}>
+<div className={`${style.flexContentWrap} ${style.spacingRight} bottomSpaceParagraph`}>
 <h4>Fast</h4>
 <h3>Organise </h3>
 <h2>Your Products and Services</h2>

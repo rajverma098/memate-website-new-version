@@ -101,9 +101,10 @@
     left: 74px;
 }
 .topLeftLayers .demo-bubble strong {
-    font-size: 13px;
+    font-size: 14px;
     line-height: 100%;
     font-weight: 700;
+    font-family: Inter !important;
 }
 .topLeftLayers .demo-bubble span {
     color: #fff;
@@ -165,10 +166,12 @@
 .topLeftLayers .enquiry-value strong {
     color: #FF971F;
     font-size: 23px;
+     font-family: Inter !important;
 }
 .topLeftLayers .enquiry-value small {
   color: #667085;
   font-size: 14px;
+   font-family: Inter !important;
 }
 
 

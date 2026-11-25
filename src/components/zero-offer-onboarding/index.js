@@ -17,7 +17,7 @@ const ZeroOfferOnboarding = () => {
             <div className="h2HeadingHome"> We offer <span className="shadow">zero</span> fees for</div>
             <div className="headingSimmer">onboarding</div>
             <p>
-           Plus, we provide a  <em className="em sequel_sans_semi_bold_head">14-day</em>  free trial because we believe our software will become indispensable to your business.
+           Plus, we provide a  <em className="em sequel_sans_semi_bold_head1">14-day</em>  free trial because we believe our software will become indispensable to your business.
             </p>
               <div className="zeroOfferBut">
                  <DarkMemateBlackBut

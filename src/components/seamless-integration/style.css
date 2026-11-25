@@ -32,12 +32,12 @@
     color: #757b8a;
     letter-spacing: 0;
     margin-bottom: 16px;
-    font-size: 24px;
+    font-size: 20px;
     font-style: normal;
     font-weight: 360;
-    line-height: 32px;
-    font-family: 'sequel_sans_roman_head' !important;
-    margin-top: 0;
+    line-height: 27px;
+    font-family: Inter !important;
+    margin-top: 13px;
 }
 .integrationWrapperAni {
     background: radial-gradient(circle, #2c2c2c, #0f0f0f);
@@ -399,6 +399,7 @@ and (max-width: 1366px){
     gap: 2px;
     margin-top: 22px;
     display: grid;
+    padding: 0 4px;
 }
     .introTextTop {
     width: 100%;

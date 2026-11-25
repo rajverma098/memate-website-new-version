@@ -149,17 +149,16 @@ letter-spacing: -1.44px;
 }
 /* changed */
 .bottom-management p {
-    color: #888E9E;
+    color: #757b8a;
     text-align: center;
-    font-size: 24px;
+    font-size: 20px;
     font-style: normal;
     font-weight: 360;
-    line-height: 32px;
-    letter-spacing: -0.72px;
-    font-family: 'sequel_sans_roman_head' !important;
+    line-height: 27px;
+    font-family: Inter !important;
     max-width: 690px;
     margin-top: 17px;
-    margin-bottom: 46px;
+    margin-bottom: 30px;
 }
 
 .client-profs {
@@ -279,6 +278,7 @@ p.owners-disp {
   .bottom-management .SStoriesHead {
     font-size:26px;
     line-height:32px;
+    letter-spacing: 0px;
 }
 .slick-initialized .slick-slide {
     display: block;
@@ -313,7 +313,7 @@ p.owners-disp {
     line-height: 26px;
 }
 .intro-sticky {
-  height: 500px;
+  height: 715px;
 }
 .apply-content {
   margin-top: 0px;
@@ -325,7 +325,7 @@ p.owners-disp {
   max-width: 320px;
 }
 .slider-item a img {
-  height: 66px;
+  height: auto;
   object-fit: cover;
 }
 .slick-slide.slick-active.slick-center.slick-current .customerstoriesitem {
@@ -335,7 +335,7 @@ p.owners-disp {
   border-radius: 15px 15px 0px 0px;
 }
 .slick-slide.slick-active.slick-center.slick-current img {
-  height: 92px;
+  height: auto;
   object-fit: cover;
 }
 .customerstoriesitem {

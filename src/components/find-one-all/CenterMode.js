@@ -299,7 +299,7 @@ function  CenterMode() {
               effect="blur" 
               style={{ width: "100%", height: "auto" }}
             />
-            <div style={{ padding: "20px", textAlign: "center" }}>
+            <div style={{ padding: "0px", textAlign: "center" }} className="boxButtonGapSpace">
                 <div className="how-to-use">
               <p>{tab.head}</p>
               </div>

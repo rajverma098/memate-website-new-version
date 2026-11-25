@@ -5,6 +5,18 @@
     flex-direction: column;
     align-items: center;
 }
+    .smokeyGradient1 {
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 0;
+    background: linear-gradient(90deg, #1ab2ff, #ffb258, #1ab2ff) 0 0 / 300%;
+    -webkit-background-clip: text;
+    gap: 44px;
+    font-size: 32px;
+    font-weight: 100;
+    line-height: 120%;
+    animation: 6s ease-in-out infinite smokeMove;
+    font-family: sequel_sans !important;
+}
 .pageBreadcrumbs ul li:first-child a {
     list-style: none;
     color: #667085;

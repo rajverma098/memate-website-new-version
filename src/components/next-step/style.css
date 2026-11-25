@@ -35,11 +35,12 @@
     justify-content: center;
 }
 .nextSupportflex p {
-    color: #29292b !important;
+    color: #757b8a !important;
     text-align: left !important;
-    font-family: sequel_sans !important;
-    font-size: 18px !important;
-    line-height: 120% !important;
+    font-family: Inter !important;
+    font-size: 20px !important;
+    line-height: 27px !important;
+    font-weight: 360 !important;
 }
 /* .nextStepWrapper button {
   border-radius: 60px;
@@ -124,16 +125,17 @@
     text-align: center;
     letter-spacing: 0;
     margin-bottom: 14px;
-    font-size: 24px;
+    font-size: 20px;
     font-style: normal;
     font-weight: 360;
     line-height: 130%;
     font-family: Inter !important;
-    max-width: 1022px;
+    max-width: 804px;
 }
 @media screen and (max-width: 767px) {
   .nextSupportflex p {
     font-size: 13px !important;
+    line-height: 20px !important;
 }
 .nextSupport__container {
     max-width: 100%;
@@ -144,11 +146,14 @@
     margin-bottom: 15px;
     padding: 0 15px;
 }
+.nextStepWrapper .next-step-page-description {
+    margin-bottom: 0px;
+}
 .nextStepWrapper .cta-lead, .nextStepWrapper .next-step-data {
   font-size: 26px;
   letter-spacing: 0;
   line-height: 35px;
-  margin: 10px 0px;
+  margin: 0px 0px;
 }
 .next-title .nextStepHeading {
   margin-top: 0px;

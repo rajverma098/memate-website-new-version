@@ -41,13 +41,13 @@
     font-family: 'sequel_sans' !important;
 }
 .sales-description-salesF {
-    color: #888E9E;
-    font-size: 18px;
+    color: #757b8a;
+    font-size: 20px;
     font-style: normal;
     font-weight: 360;
     line-height: 24px;
     letter-spacing: 0px;
-    font-family: 'sequel_sans_roman_head' !important;
+    font-family: Inter !important;
     margin-top: 37px;
 }
 .sales-imageF img {
@@ -138,9 +138,7 @@
 .sales-management-wrapper-dataF .content-wrapperF {
     padding-top: 40px;
 }
-.sales-component-contentF span ,.sales-description-salesF{
-    font-size: 16px;
-}
+
 .pricingHeadWrap {
     text-align: center;
     padding-top: 30px;

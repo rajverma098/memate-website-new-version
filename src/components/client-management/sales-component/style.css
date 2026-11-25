@@ -1,5 +1,5 @@
 .salesfeaturesWrapper {
-    padding: 62.5px 0;
+    padding: 62.5px 0 12px;
 }
 h1.h1tagsseo.h1tagsseof {
     color: #29292B;
@@ -34,18 +34,18 @@ h1.h1tagsseo.h1tagsseof {
   justify-content: center;
   align-items: center;
   margin-top: 30px;
-  max-width: 750px;
+  max-width: 930px;
   word-wrap: break-word; 
   overflow-wrap: break-word; 
   white-space: normal;
   font-weight: 360;
-   font-family: 'sequel_sans_roman_head' !important;
+  font-family: Inter !important;
 }
 .sales-component-contentF span {
   text-align: center;
-  font-family: 'sequel_sans_roman_head' !important;
-  color: #757B8A;
-  font-size:18px;
+  font-family: Inter !important;
+  color: #757b8a;
+  font-size:20px;
   font-style: normal;
   font-weight: 360;
   line-height: 24px;
