@@ -59,7 +59,7 @@
     .tron-button .tron-border rect {
       fill: none;
       stroke: url(#tron-gradient-dark);
-      stroke-width: 4;
+      stroke-width: 3;
       vector-effect: non-scaling-stroke;
     }
     .tron-button:hover .tron-border {
@@ -111,7 +111,7 @@
       white-space: nowrap;
       pointer-events: none;
       font-size: 18px;
-      font-weight: 400;
+      font-weight: 100;
       position: relative;
       font-family: 'sequel_sans' !important;
       color: #1d1d1f;

@@ -1,4 +1,4 @@
-import JobApprovalPage from '../../../page-components/job-approval';
+import JobApprovalPage from '../../../page-components/job-approval'; 
 
 export const metadata = {
   title: 'Leading Job Approval Software | MeMate Workflow Tools',

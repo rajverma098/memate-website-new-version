@@ -1,0 +1,186 @@
+.gridButtonStyle {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+}
+.gridButtonStyle.alignLeft {
+    justify-content: flex-start !important;
+    gap: 0;
+}
+.topSpaceGap .gridButtonStyle {
+    gap: 16px !important;
+    margin-top: 20px;
+}
+.tron-button-light-HeadT {
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 168px;
+    height: 52px;
+    padding: 4px 17px;
+    box-sizing: border-box;
+    background: #fff;
+    border: 1px solid #101828;
+    border-radius: 50px;
+    color: #1d1d1f;
+    text-decoration: none;
+    white-space: nowrap;
+    isolation: isolate;
+    cursor: pointer;
+    transition: border-color 0.25s ease;
+}
+.tron-button-small138 {
+    min-width: 138px;
+}
+.tron-button-light-HeadT span {
+    position: relative;
+    z-index: 2;
+   font-family: 'sequel_sans' !important;
+    font-size: 18px;
+    font-weight: 400;
+    color: #101828;
+    white-space: nowrap;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+.tron-button-light-HeadT:hover span {
+    opacity: 0.9;
+}
+@property --gradient-angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+.tron-button-light-HeadT::before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    padding: 3px;
+    border-radius: inherit;
+    background: conic-gradient(
+        from var(--gradient-angle),
+        #24B3F8 0deg,
+        #24B3F8 90deg,
+        #FFB258 180deg,
+        #FFB258 270deg,
+        #24B3F8 360deg
+    );
+    opacity: 0;
+    z-index: 1;
+    pointer-events: none;
+    box-sizing: border-box;
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    transition: opacity 0.25s ease;
+}
+.tron-button-light-HeadT:hover {
+    border-color: transparent;
+}
+.tron-button-light-HeadT:hover::before {
+    opacity: 1;
+    animation: gradientBorderRotate 3s linear infinite;
+}
+@keyframes gradientBorderRotate {
+
+    from {
+        --gradient-angle: 0deg;
+    }
+
+    to {
+        --gradient-angle: 360deg;
+    }
+
+}
+.tron-button-light-HeadT:focus-visible {
+    outline: 2px solid #1ab2ff;
+    outline-offset: 4px;
+}
+.tron-button-light-HeadT:focus-visible::before {
+    opacity: 1;
+    animation: gradientBorderRotate 3s linear infinite;
+}
+.hide {
+    display: none !important;
+}
+.spaceButtonGap {
+    margin-top: 21px;
+    margin-bottom: 21px;
+}
+.spaceButtonGap .tron-button-light-header {
+    border: 1px solid #fff;
+}
+.spaceButtonGap .tron-button-light-header span {
+    color: #1f1f1f;
+}
+.btnFormNewDesign,
+.btnFormNewDesign1 {
+    border: 0;
+    background: transparent;
+}
+@media screen and (max-width: 1024px) {
+    .gridButtonStyle {
+        gap: 12px;
+    }
+    .tron-button-light-HeadT span {
+        font-size: 16px;
+    }
+}
+@media screen and (max-width: 767px) {
+    .gridButtonStyle {
+        grid-template-columns: 1fr;
+        justify-content: center;
+        justify-items: center;
+        gap: 12px;
+    }
+    .gridButtonStyle.alignLeft {
+        justify-content: center !important;
+        justify-items: center;
+        gap: 12px;
+    }
+    .gridButtonStyle a {
+        margin: 0 auto;
+    }
+    .tron-button-light-HeadT {
+        height: 48px;
+    }
+    .tron-button-light-HeadT span {
+        font-size: 15px;
+    }
+    .spaceButtonGap {
+        margin-top: 21px;
+        margin-bottom: 21px;
+    }
+}
+@media screen and (max-width: 380px) {
+
+    .tron-button-light-HeadT {
+        min-width: 155px;
+        height: 46px;
+        padding: 4px 12px;
+    }
+    .tron-button-small138 {
+        min-width: 138px;
+    }
+    .tron-button-light-HeadT span {
+        font-size: 14px;
+    }
+}
+
+
+
+.gridImageContent .tron-button-light-HeadT,.case-studies-cta .tron-button-light-HeadT {
+    background: #29292B;
+}
+.gridImageContent .tron-button-light-HeadT span,.case-studies-cta .tron-button-light-HeadT span {
+    color: #fff;
+}
+.gridImageContent .gridButtonStyle,.case-studies-cta .gridButtonStyle {
+    margin-top: 20px;
+}

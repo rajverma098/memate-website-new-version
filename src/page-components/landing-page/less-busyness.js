@@ -65,25 +65,6 @@ const LessBusyness = () => {
   return (
     <>
       <div className={style.shelfgradientwrap}>
-        <div className={style.videobackground}>
-                   <video
-                  width="100%"
-                  height="100%"
-                  // poster="https://memate-website.s3.ap-southeast-2.amazonaws.com/videoposter-memate-bg.jpg"
-                  autoPlay
-                  muted
-                  loop
-                  playsInline
-                  className={style.reactPlayer}
-                >
-                  <source
-                    src="https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/video/video-bg.mp4"
-                    type="video/mp4"
-                  />
-                  Your browser does not support the video tag.
-                </video>
-          </div>
-
         <div className={`${style.shelfgradient} ${style.videoOverlyWrap} `}>
           <div className={style.lessContainers}>
             <h3>More Business - Less Busyness</h3>

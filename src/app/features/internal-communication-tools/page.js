@@ -1,4 +1,4 @@
-import InternalChatPage from '../../../page-components/internal-chat';
+import InternalChatPage from '../../../page-components/internal-chat'; 
 
 export const metadata = {
   title: 'Internal Communication Tools & Apps Platform | MeMate',

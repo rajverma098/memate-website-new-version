@@ -1,4 +1,4 @@
-import CalculatorsPage from '../../../page-components/calculators';
+import CalculatorsPage from '../../../page-components/calculators'; 
 
 export const metadata = {
   title: 'MeMate Business Quote Calculator | Instant Cost Estimates',

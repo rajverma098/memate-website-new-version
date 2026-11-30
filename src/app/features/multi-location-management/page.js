@@ -1,4 +1,4 @@
-import MultiLocationPage from '../../../page-components/multi-location';
+import MultiLocationPage from '../../../page-components/multi-location'; 
 
 export const metadata = {
   title: 'Multi-Location Management & Scheduling Software | MeMate',

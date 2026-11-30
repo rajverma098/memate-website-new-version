@@ -1,0 +1,396 @@
+
+.mwebmemate-features-section {
+    background: #fff;
+    width: 1200px;
+    height: 200vh;
+    margin: 44px auto 72px;
+    position: relative;
+}
+.mwebmemate-features-sticky {
+    height: 90vh;
+    position: sticky;
+    top: 47px;
+    overflow: hidden;
+}
+.mwebmemate-features-head{
+  margin-top: 100px;
+}
+.mwebmemate-features-head h2{
+  text-align: center;
+  color: #29292B;
+  font-size: 48px;
+  line-height: 60px;
+  font-family: 'sequel_sans' !important;
+  font-weight: 100;
+
+}
+  .mwebmemate-features-head .smokeyGradient {
+    font-size: 72px !important;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'sequel_sans_semi_bold_disp' !important;
+  font-weight: 100;
+  margin-bottom: 0px;
+  }
+   .smokeyGradient {
+        background: linear-gradient(90deg, #1ab2ff, #ffb258, #1ab2ff);
+        background-size: 300%;
+        animation: smokeMove 6s ease-in-out infinite;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        /* font-weight: 600; */
+      }
+      
+      @keyframes smokeMove {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+.mwebmemate-features-section::after {
+    content: "";
+    filter: blur(30px);
+    pointer-events: none;
+    will-change: transform, opacity;
+    background: radial-gradient(circle, rgba(30, 179, 220, 0.376) 0%, rgba(30, 178, 220, 0) 70%);
+    width: 164px;
+    height: 539px;
+    animation: 6s ease-in-out 0s infinite normal none running blueGlow;
+    position: absolute;
+    top: -53px;
+    right: 0px;
+    z-index: 0;
+}
+.mwebmemate-features-section:before {
+        content: "";
+    filter: blur(30px);
+    pointer-events: none;
+    pointer-events: none;
+    will-change: transform, opacity;
+    background: radial-gradient(circle, #ffb25969 0%, #ffb25900 70%);
+    width: 164px;
+    height: 539px;
+    animation: 6s ease-in-out infinite blueGlow;
+    position: absolute;
+    top: -53px;
+    left: -112px;
+}
+.mwebmemate-features-bottom::after {
+    content: "";
+    filter: blur(30px);
+    pointer-events: none;
+    will-change: transform, opacity;
+    background: radial-gradient(circle, rgba(30, 179, 220, 0.376) 0%, rgba(30, 178, 220, 0) 70%);
+    width: 164px;
+    height: 539px;
+    animation: 6s ease-in-out 0s infinite normal none running blueGlow;
+    position: absolute;
+    bottom: -53px;
+    right: 0px;
+    z-index: 0;
+}
+.mwebmemate-features-bottom:before {
+        content: "";
+    filter: blur(30px);
+    pointer-events: none;
+    pointer-events: none;
+    will-change: transform, opacity;
+    background: radial-gradient(circle, #ffb25969 0%, #ffb25900 70%);
+    width: 164px;
+    height: 539px;
+    animation: 6s ease-in-out infinite blueGlow;
+    position: absolute;
+    bottom: -53px;
+    left: -112px;
+}
+.mwebmemate-features-layout {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    width: 100%;
+    height: 90vh;
+    display: grid;
+}
+.mwebmemate-features-left {
+    color: rgb(23, 23, 23);
+    background: #F7F8FA;
+    border-radius: 30px;
+    padding: 40px;
+    position: relative;
+    overflow: hidden;
+}
+
+.mwebmemate-features-list {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+.mwebmemate-features-track {
+  position: relative;
+  top: 0;
+  left: 35px;
+  right: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.mwebmemate-feature-workforce .gridImageContent,.mwebmemate-feature-control .gridImageContent {
+    width: 100%;
+}
+.gridImageContentwrap {
+    width: 480px;
+    margin: 0 auto;
+}
+.mwebmemate-feature-workforce .gridImageContent img,.mwebmemate-feature-control .gridImageContent img {
+    padding-left: 80px;
+}
+.mwebmemate-feature-item {
+    color: #D3D6DC;
+    text-align: left;
+    cursor: pointer;
+    background: none;
+    border: none;
+    outline: none;
+    width: 100%;
+    padding: 0;
+    font-family: inherit;
+    font-size: 32px;
+    font-family: 'sequel_sans' !important;
+    font-weight: 100;
+    line-height: 40px;
+    letter-spacing: 0;
+    display: block;
+}
+.gridImageContent h3 {
+    color: #29292B;
+    margin: 0 0 12px;
+    font-family: "Inter", sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 36px;
+}
+.gridImageContent p {
+    color: #757B8A;
+    margin-bottom: 30px;
+    font-family: "Inter", sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 130%;
+}
+.mwebmemate-feature-item.active {
+  opacity: 1 !important;
+   color: #29292B;
+}
+
+.mwebmemate-features-right {
+    background: #EDEFF2;
+    border-radius: 30px;
+    position: relative;
+    overflow: hidden;
+    padding: 40px;
+}
+.mwebmemate-feature-image {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 650ms ease,
+    visibility 650ms ease;
+    align-items: center;
+    display: flex;
+}
+.gridImageContent img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+.mwebmemate-feature-implementation img {
+    width: 67%;
+    margin: 0 auto;
+}
+.gridImageContent {
+    width: 480px;
+    margin: 0 auto;
+    display: grid;
+    gap: 40px;
+    align-items: stretch;
+}
+.mwebmemate-feature-image.active {
+  opacity: 1;
+  visibility: visible;
+  z-index: 2;
+}
+
+
+@media (max-width: 991px) {
+  .mwebmemate-features-sticky {
+    padding: 12px;
+  }
+
+  .mwebmemate-features-left {
+    padding: 25px;
+  }
+
+
+  .mwebmemate-features-track {
+    left: 25px;
+    right: 15px;
+  }
+
+  .mwebmemate-feature-item {
+    font-size: 30px;
+    letter-spacing: -1px;
+  }
+}
+
+/* MOBILE */
+
+
+@media (max-width: 767px) {
+
+  .mwebmemate-features-section {
+    width: 100%;
+    height: auto;
+    margin: 0 auto 72px;
+    position: relative;
+  }
+
+  .mwebmemate-features-head {
+    margin-top: 60px;
+  }
+
+  .mwebmemate-features-head h2 {
+    font-size: 35px;
+    line-height: 38px;
+  }
+
+  .mwebmemate-features-head .smokeyGradient {
+    font-size: 52px !important;
+  }
+
+  /* Disable desktop sticky wrapper */
+  .mwebmemate-features-sticky {
+    position: relative;
+    top: auto;
+    height: auto;
+    padding: 15px;
+    overflow: visible;
+  }
+
+  .mwebmemate-features-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    height: auto;
+  }
+
+  /* LEFT FEATURE LIST */
+  .mwebmemate-features-left {
+    min-height: 350px;
+    padding: 25px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .mwebmemate-features-list {
+    position: relative;
+    inset: auto;
+    min-height: 300px;
+    overflow: hidden;
+  }
+
+  .mwebmemate-features-track {
+    position: relative;
+    top: auto;
+    left: 0;
+    right: auto;
+    gap: 0px;
+    transform: none !important;
+  }
+
+  .mwebmemate-feature-item {
+    height: auto;
+    min-height: 52px;
+    font-size: clamp(24px, 7vw, 34px);
+    line-height: 1.2;
+    letter-spacing: -1px;
+  }
+
+  /* RIGHT GRID STICKY AT BOTTOM */
+  .mwebmemate-features-right {
+    position: sticky;
+    bottom: 0;
+    top: auto;
+    height: 48vh;
+    min-height: 340px;
+    max-height: 480px;
+    width: 100%;
+    padding: 20px;
+    border-radius: 24px;
+    overflow: hidden;
+    z-index: 5;
+  }
+
+  .mwebmemate-feature-image {
+    position: absolute;
+    inset: 0;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .gridImageContent {
+    width: 100%;
+    max-width: 480px;
+    gap: 15px;
+  }
+
+  .gridImageContent img {
+    width: 100%;
+    max-height: 180px;
+    object-fit: contain;
+  }
+
+  .gridImageContentwrap {
+    width: 100%;
+  }
+
+  .gridImageContent h3 {
+    font-size: 21px;
+    line-height: 28px;
+    margin-bottom: 8px;
+  }
+
+  .gridImageContent p {
+    font-size: 15px;
+    line-height: 140%;
+    margin-bottom: 15px;
+  }
+
+  .mwebmemate-feature-workforce .gridImageContent img,
+  .mwebmemate-feature-control .gridImageContent img {
+    padding-left: 0;
+  }
+
+  .mwebmemate-feature-implementation img {
+    width: 85%;
+  }
+
+ .mwebmemate-features-bottom {
+    height: 0;
+}
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .mwebmemate-features-track,
+  .mwebmemate-feature-image,
+  .mwebmemate-feature-item {
+    transition-duration: 0.01ms;
+  }
+}

@@ -1,6 +1,5 @@
 import Images from "../../assests/images";
 import Link from "next/link";
-import "./style.css";
 import PartenerButtons from "../../layout/hover-button/PartenerButtons";
 
 const HeaderRunYourBusiness = () => {

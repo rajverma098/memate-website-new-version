@@ -1,4 +1,4 @@
-import EmployeeManagementPage from '../../../page-components/employee-management';
+import EmployeeManagementPage from '../../../page-components/employee-management'; 
 
 export const metadata = {
   title: 'Employee Management Software & Time Tracking System | MeMate',

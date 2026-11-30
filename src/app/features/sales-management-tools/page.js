@@ -76,7 +76,7 @@ export default function Feature() {
           __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c'),
         }}
       />
-      <FeaturePage />
+      <FeaturePage /> 
     </>
   );
 }

@@ -50,13 +50,9 @@
   font-size: 48px;
   font-style: normal;
   font-weight: 400;
-  line-height: 50px;
+  line-height: 60px;
   letter-spacing: 0;
 }
-/* .big-img-macMain {
-  width: 993px;
-  margin: auto;
-} */
 .home-platform h2 {
  font-family: 'sequel_sans' !important;
   max-width: 741px;
@@ -190,14 +186,14 @@
     margin-top: 14px;
 }
 .businesses-mode span {
-  color: #757B8A;
-  text-align: center;
-  font-size: 20px;
-  font-style: normal;
-  font-weight: 360;
-  letter-spacing:0px;
-  line-height: 130%;
-font-family: 'Inter' !important;
+    color: #757B8A;
+    text-align: center;
+    letter-spacing: 0;
+    font-size: 24px;
+    font-style: normal;
+    line-height: 32px;
+    font-family: 'sequel_sans_roman_head' !important;
+    font-weight: 100;
 }
 .CaseStudiesSection .section-heading p {
     color: #757b8a;
@@ -233,8 +229,7 @@ font-family: 'Inter' !important;
 }
 .businesses-mode {
     margin-top: 11px;
-    /* height: 50.4px !important; */
-    margin-bottom: 30px;
+    margin-bottom: 20px;
 }
 
 .request-btn {
@@ -357,6 +352,12 @@ font-family: 'Inter' !important;
   .gradientHeading.header-text {
     width: 100%;
 }
+  .gradientHeading.header-text {
+        font-size: 42px;
+        letter-spacing: 1px;
+        line-height: 44px;
+        font-weight: 100;
+    }
   .macBook-image {
     width: auto;
     margin: 0 auto;
@@ -432,6 +433,9 @@ font-family: 'Inter' !important;
     line-height: 25px;
     margin-bottom: 0;
   }
+  .how-to-use p br {
+    display: none;
+}
   .to-replace-bold-text {
     margin-bottom: 5px;
     line-height: 0px;

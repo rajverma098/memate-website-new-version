@@ -1,4 +1,4 @@
-import SchedulingPage from '../../../page-components/scheduling';
+import SchedulingPage from '../../../page-components/scheduling'; 
 
 export const metadata = {
   title: 'Job Scheduling Software | MeMate',

@@ -8,13 +8,13 @@ const FindOneApplication = () => {
       <div className="one-application-wrappers">
         <div className="one-application-sec">
           <div className="application-heading">
-            <h3>One application</h3>
+            <h3>All-in-One Software </h3>
           </div>
           <div className="to-replace-bold-text">
             <span className="replace-text replace-text-fonts">
-              to replace them all
+              for Business Management
             </span>
-            <br></br>
+            <p>MeMate combines essential business tools into one integrated system, eliminating duplication, delays, and data gaps.</p>
           </div>
         </div>
 

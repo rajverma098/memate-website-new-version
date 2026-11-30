@@ -1,4 +1,4 @@
-import InvoicingPage from '../../../page-components/invoicing';
+import InvoicingPage from '../../../page-components/invoicing'; 
 
 export const metadata = {
   title: 'Top Invoicing Software for Business in Australia | MeMate',

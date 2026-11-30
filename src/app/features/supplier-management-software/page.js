@@ -76,7 +76,7 @@ export default function SupplierManagement() {
           __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c'),
         }}
       />
-      <SupplierManagementPage />
+      <SupplierManagementPage /> 
     </>
   );
 }

@@ -4,12 +4,13 @@ import { useEffect } from "react";
 import Layout from "../../layout";
 import {
   QuestionAnswer,
-  SalesComponent,
-  SalesComponentFeature,
+  SalesComponent
 } from "../../components/employee-management";
 import PricingModelCommon from "@/components/pricingmodelcommon";
 import AppWrapper from "../../components/AppWrapper";
 import SmoothScroll from "../granthelp/SmoothScroll";
+import StickyFeaturesSection from "../../layout/features/StickyFeatures";
+import { EmployeeManagementToolsData } from "../../layout/features/AllFeaturesData";
 
 const ORANGE_GRADIENT =
   "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='371' height='674' viewBox='0 0 371 674' fill='none'%3E%3Cg filter='url(%23f0)'%3E%3Cellipse cx='216.899' cy='336.822' rx='47.1992' ry='167.122' fill='%23FFB259' fill-opacity='0.44'/%3E%3C/g%3E%3Cdefs%3E%3Cfilter id='f0' x='0' y='0' width='433.798' height='673.644' filterUnits='userSpaceOnUse' color-interpolation-filters='sRGB'%3E%3CfeFlood flood-opacity='0'/%3E%3CfeBlend in='SourceGraphic'/%3E%3CfeGaussianBlur stdDeviation='84.85'/%3E%3C/filter%3E%3C/defs%3E%3C/svg%3E\")";
@@ -67,9 +68,11 @@ const EmployeeManagementPage = () => {
         <div className="bgshadowwrapper">
           <SalesComponent />
         </div>
-        <div className="bgshadowwrapper salesFeatureBg">
-          <SalesComponentFeature />
-        </div>
+    <StickyFeaturesSection
+                  title="meMate"
+                  subtitle="features"
+                  features={EmployeeManagementToolsData}
+                />
         <div className="bgshadowwrapper">
             <PricingModelCommon />
         </div>

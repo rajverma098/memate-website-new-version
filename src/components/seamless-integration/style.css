@@ -5,39 +5,37 @@
 }
 .introTextTop {
     text-align: center;
-    width: 1000px;
+    width: 1120px;
     margin: 0 auto;
 }
 .introTextTop h4 {
     color: #29292b;
     letter-spacing: 0;
-    margin-top: 15px;
-    margin-bottom: 16px;
-    font-size: 30px;
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 48px;
     font-style: normal;
     font-weight: 360;
-    line-height: 32px;
-    font-family: 'sequel_sans_roman_disp' !important;
-  margin-bottom: 8px;
-  margin-top: 0;
+    line-height: 60px;
+    font-family: sequel_sans_roman_disp !important;
 }
 .flexTextwrap {
-    display: grid;
+    text-align: left;
     grid-template-columns: 1fr 1fr;
     gap: 51px;
-    text-align: left;
-    margin-top: 22px;
+    margin-top: 0;
+    display: grid;
 }
 .introTextTop p {
-    color: #757b8a;
+    color: #757B8A;
     letter-spacing: 0;
-    margin-bottom: 16px;
-    font-size: 20px;
-    font-style: normal;
-    font-weight: 360;
-    line-height: 27px;
-    font-family: Inter !important;
     margin-top: 13px;
+    margin-bottom: 16px;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 100;
+    line-height: 130%;
+    font-family: sequel_sans_roman_disp !important;
 }
 .integrationWrapperAni {
     background: radial-gradient(circle, #2c2c2c, #0f0f0f);

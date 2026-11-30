@@ -4,12 +4,13 @@ import { useEffect } from "react";
 import Layout from "../../layout";
 import {
   QuestionAnswer,
-  ChatComponent,
-  ChatComponentFeature,
+  ChatComponent
 } from "../../components/internal-chat";
 import PricingModelCommon from "@/components/pricingmodelcommon";
 import AppWrapper from "../../components/AppWrapper";
 import SmoothScroll from "../granthelp/SmoothScroll";
+import StickyFeaturesSection from "../../layout/features/StickyFeatures";
+import { InternalCommunicationToolsData } from "../../layout/features/AllFeaturesData";
 
 
 const ORANGE_GRADIENT =
@@ -68,9 +69,11 @@ const InternalChatPage = () => {
         <div className="bgshadowwrapper">
           <ChatComponent />
         </div>
-        <div className="bgshadowwrapper salesFeatureBg">
-          <ChatComponentFeature />
-        </div>
+      <StickyFeaturesSection
+                     title="meMate"
+                     subtitle="features"
+                     features={InternalCommunicationToolsData}
+                   />
         <div className="bgshadowwrapper">
             <PricingModelCommon />
         </div>

@@ -1,4 +1,4 @@
-import CommunicationPage from '../../../page-components/communication';
+import CommunicationPage from '../../../page-components/communication'; 
 
 export const metadata = {
   title: 'Team Communication Software & Tools for Business | meMate',

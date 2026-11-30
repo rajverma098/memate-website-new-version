@@ -2,15 +2,15 @@
     width: 100%;
     padding: 0 30px 24px;
     background: #ffffff00;
-    margin-top: -20px;
     position: relative;
     z-index: 1;
+    margin-top: 80px;
 }
 .business-features__container {
     grid-template-columns: repeat(3, 1fr);
     align-items: start;
     column-gap: 40px;
-    max-width: 1200px;
+    max-width: 1280px;
     margin: 0 auto;
     display: grid;
 }
@@ -20,16 +20,16 @@
 .business-feature__title {
     color: #000;
     letter-spacing: 0;
-    margin: 0 0 8px;
-    font-size: 29px;
+    margin: 0px 0 24px;
+    font-size: 32px;
     font-weight: 100;
-    line-height: 35px;
+    line-height: 40px;
     font-family: sequel_sans !important;
 }
 .business-feature__description {
-    color: #757b8a;
+    color: #757B8A;
     margin: 0 auto;
-    font-size: 20px;
+    font-size: 22px;
     font-weight: 360;
     line-height: 130%;
     font-family: Inter, sans-serif !important;
@@ -44,11 +44,11 @@
   .business-feature__title {
     letter-spacing: 0;
     margin: 0 0 8px;
-    font-size: 24px;
-    line-height: 30px;
+    font-size: 20px;
+    line-height: 24px;
 }
 .business-feature__description {
-    font-size: 20px;
+    font-size: 18px;
 }
   .business-features__container {
     grid-template-columns: 1fr;

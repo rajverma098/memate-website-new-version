@@ -1,4 +1,4 @@
-import ContractorPage from '../../../page-components/contractor';
+import ContractorPage from '../../../page-components/contractor'; 
 
 export const metadata = {
   title: 'Contractor Management Software for Aussie Business | MeMate',

@@ -57,9 +57,6 @@ body {
     top: -53px;
     right: 44px;
 }
-.headerMainButton button {
-    padding: 9px 0 !important;
-}
 
 
 
@@ -275,6 +272,9 @@ p.breaker {
     position: sticky;
     top: 0px;
     overflow: hidden;
+}
+.salesfeaturesWrapper .gridButtonStyle.alignLeft {
+    justify-content: center !important;
 }
 .pageBreadcrumbs ul li:last-child a {
     color: #106b99;

@@ -1,4 +1,4 @@
-import CalendarPage from '../../../page-components/calendar';
+import CalendarPage from '../../../page-components/calendar'; 
 
 export const metadata = {
   title: 'MeMate Calendar & Timeline Management Software Solutions',

@@ -110,21 +110,6 @@
   font-family: 'sequel_sans_black_disp' !important;
   font-weight: 100;
 }
-/* DONE  */
-
-/* @font-face {
-  font-family: "sequel_sans_bold_disp";
-  src:url("./font/SequelSans-BoldDisp.ttf") format("truetype"),
-  url("./font/SequelSans-BoldDisp.eot") format("embedded-opentype"),
-  url("./font/SequelSans-BoldDisp.woff2") format("woff2"),
-  url("./font/SequelSans-BoldDisp.woff") format("woff");
-  font-weight: normal;
-  font-style: normal;
-}
-.sequel_sans_bold_disp{
-  font-family: 'sequel_sans_bold_disp' !important;
-  font-weight: 100;
-} */
 
 @font-face {
   font-family: "sequel_sans_roman_head";
@@ -136,8 +121,6 @@
   font-weight: normal;
   font-style: normal;
     font-display: swap;
-  /* letter-spacing: -0.5px;
-  font-stretch: condensed; */
 }
 
 .sequel_sans_roman_head{

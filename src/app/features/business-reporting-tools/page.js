@@ -1,4 +1,4 @@
-import ReportsPage from '../../../page-components/reports';
+import ReportsPage from '../../../page-components/reports'; 
 
 export const metadata = {
   title: 'Business Reporting Software | MeMate Performance Tools',

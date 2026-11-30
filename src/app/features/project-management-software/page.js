@@ -1,4 +1,4 @@
-import ProjectManagementPage from '../../../page-components/project-management';
+import ProjectManagementPage from '../../../page-components/project-management'; 
 
 export const metadata = {
   title: 'Project Management Software for Aussie Businesses | MeMate',

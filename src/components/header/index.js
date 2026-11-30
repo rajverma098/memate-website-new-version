@@ -13,7 +13,6 @@ import {
 } from "./menu";
 import "./style.css";
 import MenuData from "../../layout/mobile-menu/menu-data";
-import TronButton from "../../layout/hover-button/tourn-but";
 import MemateLogoHeaderAbout from "../../svg/MemateLogoHeaderAbout";
 import FeatureMain from "../../svg/FeatureMain";
 import Industrymain from "../../svg/Industrymain";
@@ -26,9 +25,7 @@ import ResourcesActiveSVG from "../../svg/ResourcesActiveSVG";
 import FAQSVG from "../../svg/FAQSVG";
 import ContactSalesSVG from "../../svg/ContactSalesSVG";
 import WatchDemoSVG from "../../svg/WatchDemoSVG";
-import HeaderButtonWithGradient from "../../layout/hover-button/HeaderButtonWithGradient";
-// import TronRequestADemo from "../../layout/hover-button/TronRequestADemo";
-import WhiteButtonBammer from "../../layout/hover-button/WhiteButtonBammer";
+import HeaderMenuButton from "@/layout/hover-button/HeaderMenuButton";
 import DarkMemateBlackBut from "@/layout/hover-button/DarkMemateBlackBut";
 
 const DownBlackArrow =
@@ -47,36 +44,70 @@ const Header = () => {
   const pathname = usePathname();
   const menuRef = useRef(null);
   const aboutButtonRef = useRef(null);
-
+const [isHeaderVisible, setIsHeaderVisible] = useState(true);
+const lastScrollY = useRef(0);
   const handleLogoClick = () => router.push("/");
+
+
+
+useEffect(() => {
+  const handleScroll = () => {
+    const currentScrollY = window.scrollY;
+
+    // Always show header at the top
+    if (currentScrollY <= 50) {
+      setIsHeaderVisible(true);
+      lastScrollY.current = currentScrollY;
+      return;
+    }
+
+    // Scroll down: hide header
+    if (currentScrollY > lastScrollY.current) {
+      setIsHeaderVisible(false);
+    }
+    // Scroll up: show header
+    else if (currentScrollY < lastScrollY.current) {
+      setIsHeaderVisible(true);
+    }
+
+    lastScrollY.current = currentScrollY;
+  };
+
+  window.addEventListener("scroll", handleScroll, { passive: true });
+
+  return () => {
+    window.removeEventListener("scroll", handleScroll);
+  };
+}, []);
+
+
+
+
+
 
   const menuItemList = [
     {
       id: 1,
       label: <Link href="/features">Features</Link>,
       selectedIcon: menuImages.featureImage,
-      // unselectedIcon: menuImages.featureImageUnselected,
       unselectedIcon: <FeatureMain />,
     },
     {
       id: 2,
       label: <Link href="/industries">Made For</Link>,
       selectedIcon: menuImages.industrySelected,
-      // unselectedIcon: menuImages.industryUnSelected,
       unselectedIcon: <Industrymain />,
     },
     {
       id: 3,
       label: <a>News & Stories</a>,
       selectedIcon: menuImages.newStorySelected,
-      // unselectedIcon: menuImages.newStoryUnSelected,
       unselectedIcon: <NewsAndStoriesmain />,
     },
     {
       id: 4,
       label: <Link href="/about">About</Link>,
       selectedIcon: menuImages.aboutSelected,
-      // unselectedIcon: menuImages.aboutUnselected,
       unselectedIcon: <AboutMain />,
     },
   ];
@@ -122,7 +153,6 @@ const Header = () => {
         return <MenuNews onSubItemClick={() => handleSubItemClick(3)} />;
       case 4:
         return <MenuAbout onSubItemClick={() => handleSubItemClick(4)} />;
-      //done till here
       case 5:
         return <MenuLegal onSubItemClick={() => handleSubItemClick(5)} />;
       case 6:
@@ -151,7 +181,11 @@ const Header = () => {
   return (
     <div>
       <MenuData />
-      <div className="navbar">
+      <div
+  className={`navbar ${
+    isHeaderVisible ? "navbar-visible" : "navbar-hidden"
+  }`}
+>
         <div className="navbar-container">
           <div className="navbar-logo-wrapper">
             <Link href="/">
@@ -209,7 +243,7 @@ const Header = () => {
             </div>
           </div>
           <div className="headerMainButton">
-             <DarkMemateBlackBut
+             <HeaderMenuButton
             link1="https://app.memate.com.au/"
             link2="https://app.memate.com.au/requestdemo"
             target="_blank"
@@ -219,38 +253,6 @@ const Header = () => {
             showButton2={true}
           />
           </div>
-          {/* <div className="dflexbannerbtn dflexbannerHeaderbtn dflexbannerbtnp">
-                <div className="request-btn">
-                  <Link
-                    href="https://app.memate.com.au/requestdemo"
-                    target="_blank"
-                    className="nav-btn--get-started  navbar-link"
-                  >
-                       <WhiteButtonBammer text="Request a Demo"/>
-                  </Link>
-                </div>
-                <div className="navbar-log-in">
-            
-            <Link
-              href="https://app.memate.com.au/"
-              target="_blank"
-              className="nav-btn--get-started navbar-link"
-            >
-              <TronButton text="Log In" />
-            </Link>
-          </div>
-          </div> */}
-          {/* <div className="navbar-log-in">
-            
-            <Link
-              href="https://app.memate.com.au/"
-              target="_blank"
-              className="nav-btn--get-started navbar-link"
-            >
-              <TronButton text="Log In" />
-            </Link>
-          </div> */}
-
           {showDropDown && (
             <div ref={menuRef} className="header-menu-wrapper">
               <div className="header-menu-header-div">
@@ -265,9 +267,7 @@ const Header = () => {
                             ? "header-menu-item"
                             : "header-menu-item-unselected"
                         }
-                        onMouseEnter={() => setSelectedMenuItem(menu.id)}
-                        // onMouseLeave={() => setSelectedMenuItem(menu.id)}
-                      >
+                        onMouseEnter={() => setSelectedMenuItem(menu.id)}>
                         <div
                           className={
                             selectedMenuItem === menu.id
@@ -275,10 +275,6 @@ const Header = () => {
                               : "header-menu-icon-wrapper"
                           }
                         >
-                          {/* <p */}
-                          {menu.unselectedIcon}
-                          {/* alt={menu.unselectedIcon} */}
-                          {/* // /> */}
                           <p
                             style={{
                               marginLeft: `${menu.id === 3 ? "6px" : ""}`,
@@ -318,10 +314,7 @@ const Header = () => {
                   {renderContent()}
                 </div>
                 <div className="header-menu-header-div-memate-component">
-                  {/* <img src={Images.logo} alt="logo" type="image/svg+xml" /> */}
-                  {/* <picture > */}
                   <MemateLogoHeaderAbout alt="logo" type="image/svg+xml" />
-                  {/* </picture> */}
                   <div className="header-menu-memate-feature">
                     <div className="header-menu-feature">
                       <img src={menuImages.meMateCheck} alt="meMateCheck" />
@@ -365,23 +358,12 @@ const Header = () => {
                     </div>
                   </div>
                   <div className="request-a-button-wrapper">
-                   
-       <DarkMemateBlackBut
-      link2="https://app.memate.com.au/requestdemo"
-      className="alignLeft"
-      target="_blank"
-      buttonTextlight="Request a Demo"
-      showButton2={true}
-    />
-
-                    {/* <Link
-                      href="https://app.memate.com.au/requestdemo"
-                      >
-                      <HeaderButtonWithGradient
-                        text="Request a Demo"
-                        borderVal="black"
-                      />
-                    </Link> */}
+                    <DarkMemateBlackBut
+                    link2="https://app.memate.com.au/requestdemo"
+                    className="alignLeft"
+                    target="_blank"
+                    buttonTextlight="Request a Demo"
+                    showButton2={true}/>
                   </div>
                 </div>
               </div>
@@ -428,20 +410,14 @@ const Header = () => {
                         selectedMenuItem === 6
                           ? "header-footer-legal-text-selected"
                           : "header-footer-legal-text"
-                      }
-                    >
+                      }>
                       Resources
                     </p>
                   </div>
                   <div
                     className="header-footer-legal header-footer-faqs"
-                    style={{ cursor: "pointer" }}
-                  >
+                    style={{ cursor: "pointer" }}>
                     <Link href="/faqs">
-                      {/* <img
-      src={location.pathname === "/faqs" ? menuImages.selectedLegal : menuImages.unselectedLegal}
-      alt="faqs-icon"
-    /> */}
                       <FAQSVG />
 
                       <p
@@ -458,7 +434,6 @@ const Header = () => {
                 </div>
                 <div className="header-menu-footer-left-content">
                   <div className="header-footer-legal">
-                    {/* <img src={menuImages.unselectedSales} alt="unselectedSales" /> */}
                     <ContactSalesSVG />
                     <Link href="/contact-us">
                       {" "}
@@ -468,10 +443,6 @@ const Header = () => {
                     </Link>
                   </div>
                   <div className="header-footer-legal">
-                    {/* <img
-                      src={menuImages.unselectedWatchDemo} alt="unselectedWatchDemo"
-                      style={{ marginTop: "-2px" }}
-                    /> */}
                     <WatchDemoSVG />
                    
                       {" "}

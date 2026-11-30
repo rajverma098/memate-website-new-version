@@ -1,5 +1,5 @@
 .one-application-sec {
-  margin-top: 70px;
+  margin-top: 100px;
 }
 
 .request-btn.request-btnApp-white .get-started-border-box .btn-base--black {
@@ -11,13 +11,16 @@
   font-weight: 420!important;
   font-family: "sequel_sans" !important;
 }
-/* .gradientAnimenate {
-  background-color: #29292b;
-  -webkit-text-fill-color: transparent;
-  background-image: linear-gradient(90deg, #29292b, #29292b);
-  -webkit-background-clip: text;
-  background-clip: text;
-} */
+.to-replace-bold-text p {
+    color: #757B8A;
+    margin: 0 auto;
+    font-size: 22px;
+    font-weight: 360;
+    line-height: 130%;
+    font-family: Inter, sans-serif !important;
+    max-width: 843px;
+    margin: 17px auto 23px;
+}
 .sliderTabWrapper .slick-slide.slick-active.slick-center.slick-current span {
     color: #000;
     font-family: 'sequel_sans' !important;
@@ -275,7 +278,7 @@ ul.tab-list li p {
     font-style: normal;
     font-weight: 400;
     line-height: 20px;
-    font-family: Inter !important;
+    font-family: "sequel_sans" !important;
 }
 .large-image-container {
   text-align: center;
@@ -486,9 +489,9 @@ and (max-width: 1366px){
   .large-image-container {
     width: 100% !important;
 }
-  /* span.gradientAnimenate {
-    font-size: 40px !important;
-} */
+.to-replace-bold-text p {
+    font-size: 19px;
+}
 .replace-text{
   padding-bottom: 0px;
 }

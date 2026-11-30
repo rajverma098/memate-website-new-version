@@ -1,4 +1,4 @@
-import TaskManagementPage from '@/page-components/task-management';
+import TaskManagementPage from '@/page-components/task-management'; 
 
 export const metadata = {
   title: 'Task Management App with To Do List Tools | MeMate',

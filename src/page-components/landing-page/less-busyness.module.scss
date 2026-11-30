@@ -26,10 +26,6 @@
 
 .shelfgradientwrap{
   position: relative;
-  overflow: hidden;
-   @media only screen and (min-width: 600px) and (max-width: 1024px) {
-  overflow: visible;
-      }
 .videobackground{
   max-width: 1920px;
   margin: 0 auto;
@@ -73,42 +69,9 @@ height: 810px;
 }
 
 
-  .videoOverlyWrap{
-   position: absolute;
-    top: 0px;
-    left: 0;
-    right: 0;
-    margin: 0 auto;
-      @media screen and (max-width: 1100px) {
-        top: 0px;
-      }
-     @media only screen and (min-width: 1300px) and (max-width: 1800px) {
-      top: -15px;
-
-    }
-      @media screen and (max-width: 767px) {
-      position: relative;
-      top: 41px;
-      }
-      @media only screen and (min-width: 600px) and (max-width: 1024px) {
-      position: relative;
-      }
-     
-  }
 .shelfgradient {
-    //     padding: 70px 0 318px;
-    // position: relative;
-    // // width: 100%;
-    // overflow: hidden;
-    // // width: 1920px;
-    // margin: 0px auto 0;
-    // z-index: 1;
-    // background: url(https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/Zero_Fees_2_k6zkkz.png);
-    // background-position: top center;
-    // background-size: contain;
-    // background-repeat: no-repeat;
     @media screen and (max-width: 767px) {
-        padding: 0px 0 85px;
+        padding: 43px 0 43px;
         background-position: bottom;
         background-size: contain;
     } 
@@ -146,18 +109,18 @@ and (max-width: 1366px) {
     margin-top: 15px;
     color: #29292B;
     text-align: center;
-    font-size: 72px;
+    font-size: 64px;
     font-style: normal;
     font-weight: 100;
     line-height: 80px; 
-    letter-spacing: -2.16px;
+    letter-spacing: 0px;
      @media screen and (max-width: 767px) {
          font-size: 42px;
          line-height: 42px;
          }
     @media screen and (max-width: 480px) {
         font-size: 22px;
-        margin-bottom: 15px;
+        margin-bottom: 0px;
         line-height: 28px;
         letter-spacing: 0px;
   }
@@ -166,8 +129,8 @@ and (max-width: 1366px) {
     margin: 0 auto 30px;
     padding-top: 15px;
     letter-spacing: 0;
-    color: #757b8a;
-    font-size: 20px;
+    color: #757B8A;
+    font-size: 24px;
     font-style: normal;
     font-weight: 360;
     line-height: 130%;
@@ -194,7 +157,7 @@ and (max-width: 1366px) {
            @media only screen and (min-width: 1300px) and (max-width: 1800px) {
                  width: 713px;
         height: 409px;
-        margin: 0 auto 182px;
+        margin: 0 auto 0px;
              }
        @media screen and (max-width: 1024px) {
         width: 100%;

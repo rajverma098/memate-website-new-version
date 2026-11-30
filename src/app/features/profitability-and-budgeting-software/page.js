@@ -1,4 +1,4 @@
-import ProfitabilityAndBudgetingPage from '../../../page-components/profitability-and-budgeting';
+import ProfitabilityAndBudgetingPage from '../../../page-components/profitability-and-budgeting'; 
 
 export const metadata = {
   title: 'Budgeting & Profitability Software for Aussie SMEs | MeMate',
