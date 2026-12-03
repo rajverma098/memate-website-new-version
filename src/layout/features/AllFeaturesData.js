@@ -74,11 +74,10 @@ export const HomeFeaturesData = [
   },
 ];
 
-
 export const ClientManagementSoftwareData = [
   {
     id: "Intelligent",
-    title: "Clients management",
+    title: "Clients Management",
     heading: "Intelligent",
     description:
       "Keep all your existing clients or manage your prospective clients in one place. One of the most important CRM tools for small businesses is to keep your client database organised, secure, and well-structured. Easily accessible for marketing and statistics.",
@@ -86,92 +85,84 @@ export const ClientManagementSoftwareData = [
       "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/features/client-management01-min.png",
   },
   {
-    id: "boost",
-    title: "Boost Profits & efficiency",
-    heading: "Dashboard",
+    id: "Intuitive",
+    title: "Client Relationship Management",
+    heading: "Intuitive",
     description:
-      "See the real-time costs and time spent on each product or service, and adjust pricing by viewing operational profits in real time.",
+      "The structured database of clients is of great value to the business and helps with business growth. meMate is designed with firm CRM capabilities to help your management keep the database clean, safe, and accessible. It also allows them to upload new clients quickly and easily.",
     image:
-      "https://memate-website.s3.ap-southeast-2.amazonaws.com/case-studies-gallerys/stickyscroll-dashboard.png",
+      "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/features/supplier-management02-min.png",
   },
   {
-    id: "financial",
-    title: "Real-time financial insights",
-    heading: "Finance",
+    id: "Smart",
+    title: "Tool for Small Business",
+    heading: "Smart",
     description:
-      "Oversee company performance by product or service type. Reward managers based on actual performance, and view transparent, easy-to-understand statistics.",
+      "In meMate, we display all necessary information for every client automatically, including total turnover, average income per day, total amount of orders, and order frequency. This helps you navigate your marketing activities in the best client management CRM in Australia.",
     image:
-      "https://memate-website.s3.ap-southeast-2.amazonaws.com/case-studies-gallerys/stickyscroll-finance.png",
+      "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/features/supplier-management03-min.png",
   },
   {
-    id: "team",
-    title: "Motivate your team",
-    heading: "Powerful",
+    id: "Wise",
+    title: "Complete Optimisation Software",
+    heading: "Wise",
     description:
-      "Motivate your team by showing real-time results and potential rewards for achieving targets. Encourage your employees and contractors to perform at their best.",
+      "A CRM where you can see all your client requests,complete projects, and ongoing projects with just a few clicks. That’s what we call smart and simple software for client database management.",
     image:
-      "https://memate-website.s3.ap-southeast-2.amazonaws.com/case-studies-gallerys/stickyscroll-powerful.png",
+      "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/features/supplier-management04-min.png",
   },
   {
-    id: "control",
-    title: "Total control anywhere",
-    heading: "Agile",
+    id: "Dynamic",
+    title: "Detailed Client Information",
+    heading: "Dynamic",
     description:
-      "At any stage, view projects, work, linked expenses, employee time, and subcontractors. Gain a clear overview of what's happening in your company at any time.",
+      "You can add multiple client locations, including detailed company descriptions, key personnel, and addresses formatted to Australian standards. We’ve thought of everything.",
     image:
-      "https://memate-website.s3.ap-southeast-2.amazonaws.com/case-studies-gallerys/stickyscroll-agile.png",
-  },
-  {
-    id: "workforce",
-    title: "Understand your workforce",
-    heading: "In-depth",
-    description:
-      "Efficiently track employee and subcontractor hours with real-time updates on their progress. Our system also streamlines timesheet and invoice submissions.",
-    image:
-      "https://memate-website.s3.ap-southeast-2.amazonaws.com/case-studies-gallerys/stickyscroll-indeph.png",
+      "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/features/supplier-management05-min.png",
   },
 ];
+
 
 export const SupplierManagementSoftwareData = [
   {
     id: "Organised",
     heading: "Organised",
-    title: "Supplier database",
+    title: "Supplier Database",
     description: "Keep your supplier information organised and accessible with our database feature. Easily manage details, track orders, and improve communication with your suppliers, all in one place. This tool helps you streamline your supply chain operations.",
     image: "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/features/supplier-management01-min.png",
   },
   {
     id: "Helpful",
     heading: "Helpful",
-    title: "Supplier management",
+    title: "Supplier Management",
     description: "Our Supplier Management feature simplifies handling your supplier relationships. It shows all previous and existing orders, payment statuses, and overall turnover, helping you navigate exact expenses efficiently.",
     image: "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/features/supplier-management02-min.png",
   },
   {
     id: "Centralised",
     heading: "Centralised",
-    title: "Supplier contacts in one place",
+    title: "Supplier Contacts in one Place",
     description: "Keep all your supplier contacts in one place with our centralised system. Easily store, access, and manage contact information, ensuring quick communication and efficient organisation. This feature helps you stay connected and maintain strong supplier relationships.",
     image: "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/features/supplier-management03-min.png",
   },
   {
     id: "Insightful",
     heading: "Insightful",
-    title: "Help your managers",
+    title: "Help Your Managers",
     description: "Quickly find your preferred suppliers with just a few clicks. This feature allows management to easily access and select the suppliers you need, streamlining your workflow and saving time.",
     image: "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/features/supplier-management04-min.png",
   },
   {
     id: "Essential",
     heading: "Essential",
-    title: "Supplier order history",
+    title: "Supplier Order History",
     description: "Easily view your previous orders for each supplier. This feature helps you track order history, review past transactions, and make informed decisions, all in oneconvenient location.",
     image: "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/features/supplier-management05-min.png",
   },
   {
     id: "Convenient",
     heading: "Convenient",
-    title: "Supplier reports",
+    title: "Supplier Reports",
     description: "Get a clear supplier overview that highlights where you spend the most. This feature helps you identify key suppliers, allowing you to make informed executive decisions based on spending patterns.",
     image: "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/features/supplier-management06-min.png",
   },
@@ -181,7 +172,7 @@ export const SalesManagementToolsData = [
   {
     id: "Leads",
     heading: "Leads",
-    title: "Sales management",
+    title: "Sales Management",
     description:
       "The Sales tab functions as a central hub for all your active sales, requests, quotes, drafts, and proposals. It’s asimplified version of a sales pipeline for any business.",
     image:
@@ -190,7 +181,7 @@ export const SalesManagementToolsData = [
   {
     id: "Unique",
     heading: "Unique",
-    title: "CRM Sales Tool for small business",
+    title: "CRM Sales Tool for Small Business",
     description:
       "It works as your CRM, allowing you to track the progress of your leads, add notes for the entire team, and manage follow-ups. A simple yet effective solution.",
     image:
@@ -198,7 +189,7 @@ export const SalesManagementToolsData = [
   },
   {
     id: "Salesforce",
-    heading: "Salesforce for small business",
+    heading: "Salesforce for Small Business",
     title: "Sales pipeline",
     description:
       "Designed with small businesses in mind, this software provides all possible scenarios for your ongoing sales activities and helps you navigate them with ease.",
@@ -208,7 +199,7 @@ export const SalesManagementToolsData = [
   {
     id: "Powerful",
     heading: "Powerful and simple",
-    title: "Sales Process optimisation software",
+    title: "Sales Process Optimisation Software",
     description:
       "With meMate, optimising your sales process is simple. It handles almost everything for you— sending reminders, quotes, or business proposals with just one click. This allows one manager to handle many more clients efficiently.",
     image:
@@ -217,7 +208,7 @@ export const SalesManagementToolsData = [
   {
     id: "Agile",
     heading: "Agile",
-    title: "Pipeline management",
+    title: "Pipeline Management",
     description:
       "Streamline your sales process with our intuitive pipeline management tool. View all stages of your sales funnel in one place, making it easy to track progress, manage leads, and close deals faster.",
     image:
@@ -228,7 +219,7 @@ export const SalesManagementToolsData = [
 export const ProjectManagementSoftwareData = [
   {
     id: "User-friendly",
-    title: "Project Management timeline",
+    title: "Project Management Timeline",
     heading: "User-friendly",
     description:
       "We provide a complete dashboard to help you manage your ongoing projects. Easily subdivide projects into tasks and maintain a comprehensive project card with all the related information in one place.",
@@ -255,7 +246,7 @@ export const ProjectManagementSoftwareData = [
   },
   {
     id: "Comprehensive",
-    title: "Budget management",
+    title: "Budget Management",
     heading: "Comprehensive",
     description:
       "Keep track of your budget and operational profit with ease. All linked expenses and jobs assigned to contractors or time logged by employees are automatically reflected in real-time.",
@@ -285,7 +276,7 @@ export const ProjectManagementSoftwareData = [
 export const BusinessReportingToolsData = [
   {
     id: "Insightful",
-    title: "Executive reports",
+    title: "Executive Reports",
     heading: "Insightful",
     description:
       "At meMate, we strive to make things easier without compromising functionality. Our executive reports are designed based on feedback from business owners and continuous surveys, ensuring they meet the real needs of your business.",
@@ -294,7 +285,7 @@ export const BusinessReportingToolsData = [
   },
   {
     id: "Modern",
-    title: "Targets reports",
+    title: "Targets Reports",
     heading: "Modern",
     description:
       "Set monthly targets for your team and let them track their results in real time. Clear and objective targets are essential for motivating both management and sales teams, and meMate makes it easy to monitor progress.",
@@ -303,7 +294,7 @@ export const BusinessReportingToolsData = [
   },
   {
     id: "Advanced",
-    title: "Business overview",
+    title: "Business Overview",
     heading: "Advanced",
     description:
       "Get a real-time view of key business metrics, including quote volumes, payments, receivables, invoices, and unpaid amounts. Easily compare these figures with last month's performance to track progress and trends.",
@@ -312,7 +303,7 @@ export const BusinessReportingToolsData = [
   },
   {
     id: "Detailed",
-    title: "Conversion reports",
+    title: "Conversion Reports",
     heading: "Detailed",
     description:
       "Track your conversions in real time—from catching requests to processing quotes and turning them into projects. See exact numbers at each stage, empowering you to make informed executive decisions.",
@@ -321,7 +312,7 @@ export const BusinessReportingToolsData = [
   },
   {
     id: "Proactive",
-    title: "Department performance",
+    title: "Department Performance",
     heading: "Proactive",
     description:
       "Each department's performance is automatically tracked based on project cost breakdowns, allowing you to identify strong and weak products or services. This helps you make informed decisions to optimise your business.",
@@ -342,7 +333,7 @@ export const BusinessReportingToolsData = [
 export const ProfitabilityBudgetingSoftwareData = [
   {
     id: "Efficient",
-    title: "Quotation system",
+    title: "Quotation System",
     heading: "Efficient",
     description:
       "In meMate, we developed the quotation system to set a budget for each position, calculating every margin or markup. This allows your business to turn those figures into operational profit, providing clear financial insight from the start.",
@@ -350,7 +341,7 @@ export const ProfitabilityBudgetingSoftwareData = [
   },
   {
     id: "Economical",
-    title: "Smart approach",
+    title: "Smart Approach",
     heading: "Economical",
     description:
       "Preset calculators in meMate allow you to set budgets for products and services, which managers can easily select during the quotation process. This reduces the chances of mistakes, ensures reliable pricing, and speeds up the time it takes to generate quotes.",
@@ -358,7 +349,7 @@ export const ProfitabilityBudgetingSoftwareData = [
   },
   {
     id: "Versatile",
-    title: "Budget control",
+    title: "Budget Control",
     heading: "Versatile",
     description:
       "View your overall budget as well as the budget for each position in meMate. Use this data to create jobs for your contractors and schedule time shifts for your team, ensuring efficient resource allocation.",
@@ -366,7 +357,7 @@ export const ProfitabilityBudgetingSoftwareData = [
   },
   {
     id: "Powerful",
-    title: "Projects overview",
+    title: "Projects Overview",
     heading: "Powerful",
     description:
       "View all your projects on one screen, including the cost of sales, contracts, invoices, and operational expenses allocated to each project. This provides a truly unique system that calculates the exact operational profit for each project.",
@@ -374,7 +365,7 @@ export const ProfitabilityBudgetingSoftwareData = [
   },
   {
     id: "Essential",
-    title: "Data at every step",
+    title: "Data at Every Step",
     heading: "Essential",
     description:
       "meMate displays only the essential data to help you navigate through the numbers with ease, without needing a full-time operations person. Our system is designed to simplify without compromising on depth and detail.",
@@ -382,7 +373,7 @@ export const ProfitabilityBudgetingSoftwareData = [
   },
   {
     id: "Modern",
-    title: "Way to do business",
+    title: "Way to do Business",
     heading: "Modern",
     description:
       "We provide an unprecedented, simple way to run your business, with full control over the profitability of each product or service. Our system simplifies budgeting by setting it at the quotation stage, linking every expense to the project. If expenses aren't tied to a specific project, they are distributed across multiple projects as operational expenses.",
@@ -451,21 +442,21 @@ export const ContractorManagementSoftwareData = [
   },
   {
     id: "Convenient",
-    title: "Work scheduling",
+    title: "Work Scheduling",
     heading: "Convenient",
     description: "With meMate, you can issue work contracts to individual contractors in your organisation, allowing them to accept, complete, and report work for approval directly through the meMate application.",
     image: "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/contractor-sche.svg"
   },
   {
     id: "Collaborative",
-    title: "System for your team",
+    title: "System for Your Team",
     heading: "Collaborative",
     description: "Submit work to contractors, approve upon completion, and automatically receive their invoice. Assign contracts like any other job or task within the project with a simple click.",
     image: "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/contractor-team.svg"
   },
   {
     id: "Productive",
-    title: "Design and functionality",
+    title: "Design and Functionality",
     heading: "Productive",
     description: "Designed to centralise all your contractors in one place. Submit work to individuals or groups, set tasks at an hourly or fixed rate, and monitor performance with ease.",
     image: "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/contractor-functi.svg"
@@ -479,7 +470,7 @@ export const ContractorManagementSoftwareData = [
   },
   {
     id: "Centralised",
-    title: "software for your business",
+    title: "software for Your Business",
     heading: "Centralised",
     description: "Create tasks, assign them to individual contractors, monitor progress in real time, approve upon completion, and communicate all within one platform.",
     image: "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/contractor-business.svg"
@@ -548,10 +539,10 @@ export const TimeTrackingSoftwareData = [
   },
   {
     id: "Comprehensive",
-    title: "Contractors job scheduling",
+    title: "Contractors job Scheduling",
     heading: "Comprehensive",
     description: "Schedule jobs for contractors and view all assignments in a single calendar. Track the time spent on each job, monitor job statuses, and review notes for seamless contractor management.",
-    image: "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/job-contractors-img.svg"
+    image: "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/time-traker-comprehensive.svg"
   },
   {
     id: "Productive",
@@ -663,7 +654,7 @@ export const TeamCommunicationToolsData = [
   },
   {
     id: "Modern",
-    title: "Ways of communication",
+    title: "Ways of Communication",
     heading: "Modern",
     description:
       "Use our mobile application to receive notes from contractors and employees, store photos, and keep all communication organized within the project card.",
@@ -681,7 +672,7 @@ export const TeamCommunicationToolsData = [
   },
   {
     id: "Seamless",
-    title: "Accessible Data history",
+    title: "Accessible Data History",
     heading: "Seamless",
     description:
       "We’ve designed everything for you to easily store information related to your business projects. With just two clicks, you can retrieve the complete project history.",
@@ -693,7 +684,7 @@ export const TeamCommunicationToolsData = [
 export const InvoicingSoftwareData = [
   {
     id: "Strategic",
-    title: "Invoicing functionality",
+    title: "Invoicing Functionality",
     heading: "Strategic",
     description:
       "meMate’s unique, strategic, and robust horizontal business process system allows you to create invoices based on quotations or calculations. It seamlessly converts existing calculations into invoices, which can be sent directly to the customer.",
@@ -702,7 +693,7 @@ export const InvoicingSoftwareData = [
   },
   {
     id: "Automated",
-    title: "invoice management",
+    title: "Invoice Management",
     heading: "Automated",
     description:
       "All your invoices are in one place, with easy options to mark partial or full payments. A simple follow-up button helps you reduce the time spent chasing overdue invoices for your business.",
@@ -711,7 +702,7 @@ export const InvoicingSoftwareData = [
   },
   {
     id: "Convenient",
-    title: "online payments",
+    title: "Online Payments",
     heading: "Convenient",
     description:
       "Allow your clients to pay invoices online, making the payment process quick and easy. This convenience ensures a smoother experience for every one of your clients.",
@@ -729,7 +720,7 @@ export const InvoicingSoftwareData = [
   },
   {
     id: "Organised",
-    title: "Client statements",
+    title: "Client Statements",
     heading: "Organised",
     description:
       "Send your clients a complete statement of outstanding invoices to keep them informed. You can also print out the invoices that need your team’s attention for easy follow-up.",
@@ -759,7 +750,7 @@ export const JobManagementSoftwareData = [
   },
   {
     id: "Proactive",
-    title: "Shift Management app for employees",
+    title: "Shift Management app for Employees",
     heading: "Proactive",
     description:
       "meMate offers employee rostering with complete control. Employees can use the meMate application to easily view all their assigned shifts and track their work time efficiently.",
@@ -768,7 +759,7 @@ export const JobManagementSoftwareData = [
   },
   {
     id: "Comprehensive",
-    title: "Contractors job scheduling",
+    title: "Contractors job Scheduling",
     heading: "Comprehensive",
     description:
       "Schedule jobs for contractors and view all assignments in a single calendar. Track the time spent on each job, monitor job statuses, and review notes for seamless contractor management.",
@@ -777,7 +768,7 @@ export const JobManagementSoftwareData = [
   },
   {
     id: "Effective",
-    title: "Shift and job templates",
+    title: "Shift and job Templates",
     heading: "Effective",
     description:
       "Create templates for shifts and jobs to streamline your weekly scheduling and allocation process. Save time by reusing templates for recurring tasks, ensuring quick and efficient job management.",
@@ -786,7 +777,7 @@ export const JobManagementSoftwareData = [
   },
   {
     id: "Modern",
-    title: "Utilise meMate mobile application",
+    title: "Utilise meMate Mobile Application",
     heading: "Modern",
     description:
       "With the meMate mobile application, your team of employees and contractors can view, approve, and perform shifts and jobs assigned to them. This ensures clear communication and smooth task execution directly from their mobile devices.",
@@ -795,7 +786,7 @@ export const JobManagementSoftwareData = [
   },
   {
     id: "Strategic",
-    title: "Shift and job overview",
+    title: "Shift and job Overview",
     heading: "Strategic",
     description:
       "View all shifts and plan jobs for your team in one screen. Easily assess workloads and optimise shifts and contractor assignments to ensure efficiency and balance across your projects.",

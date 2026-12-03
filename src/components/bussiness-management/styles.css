@@ -41,17 +41,17 @@
 .home-platform {
     margin-top: 33px;
 }
-.home-platform h1 {
- font-family: 'sequel_sans' !important;
-  max-width: 741px;
-  margin: auto;
-  color: #29292B;
-  text-align: center;
-  font-size: 48px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 60px;
-  letter-spacing: 0;
+.home-platform h1, .home-platform h2 {
+    color: #29292b;
+    text-align: center;
+    letter-spacing: 0;
+    max-width: 588px;
+    margin: auto;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 39px;
+    font-family: sequel_sans !important;
 }
 .home-platform h2 {
  font-family: 'sequel_sans' !important;
@@ -436,10 +436,11 @@
   .how-to-use p br {
     display: none;
 }
-  .to-replace-bold-text {
+.to-replace-bold-text {
     margin-bottom: 5px;
-    line-height: 0px;
-  }
+    line-height: 0;
+    padding: 0 14px;
+}
   .sliderTabWrapper .slick-slide {
     margin: 20px 15px !important;
   }

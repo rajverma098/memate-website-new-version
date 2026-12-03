@@ -639,6 +639,9 @@ p.graph-business {
     margin: 0 auto;
     display: grid;
 }
+.bg-scroll {
+    top: 38px;
+}
   .dashboard-wrapper {
     padding: 0px 1px !important;
 }

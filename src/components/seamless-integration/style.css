@@ -404,9 +404,11 @@ and (max-width: 1366px){
 }
 .introTextTop p {
     font-size: 20px;
+    margin: 0;
 }
 .introTextTop h4 {
     font-size: 27px;
+    line-height: 35px;
 }
     .integation-title span {
         font-size: 30px;

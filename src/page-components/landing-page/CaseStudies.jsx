@@ -9,10 +9,10 @@ const caseStudyColumns = [
   [
     { type: "image", src: "https://memate-website.s3.ap-southeast-2.amazonaws.com/case-studies-gallerys/case-studies-img01.jpg", height: 276 },
     { type: "image", src: "https://memate-website.s3.ap-southeast-2.amazonaws.com/case-studies-gallerys/case-studies-img04.jpg", height: 276 },
-    { type: "image", src: "https://memate-website.s3.ap-southeast-2.amazonaws.com/case-studies-gallerys/case-studies-img03.jpg", height: 276, slug: "provinyl" },
+    { type: "image", src: "https://memate-website.s3.ap-southeast-2.amazonaws.com/case-studies-gallerys/case-studies-img03.jpg", height: 276 },
   ],
   [
-    { type: "video", src: "https://memate-website.s3.ap-southeast-2.amazonaws.com/potrait-memate-provinyl.mp4", poster: "https://memate-website.s3.ap-southeast-2.amazonaws.com/case-studies-gallerys/case-studies-img02.jpg", height: 276 },
+    { type: "video", src: "https://memate-website.s3.ap-southeast-2.amazonaws.com/potrait-memate-provinyl.mp4", poster: "https://memate-website.s3.ap-southeast-2.amazonaws.com/case-studies-gallerys/case-studies-img02.jpg", height: 276,slug: "/customer-stories/case-study-provinyl-car-wrapping-business-software" },
     { type: "image", src: "https://memate-website.s3.ap-southeast-2.amazonaws.com/case-studies-gallerys/case-studies-img05.jpg", height: 276 },
     { type: "image", src: "https://memate-website.s3.ap-southeast-2.amazonaws.com/case-studies-gallerys/case-studies-img06.jpg", height: 276 },
   ],
@@ -28,7 +28,7 @@ const caseStudyColumns = [
   ],
   [
     { type: "image", src: "https://memate-website.s3.ap-southeast-2.amazonaws.com/case-studies-gallerys/case-studies-img13.jpg", height: 276 },
-    { type: "video", src: "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/MeMate+x+Camerafix-vertical_1215-subs.mp4", poster: "https://memate-website.s3.ap-southeast-2.amazonaws.com/case-studies-gallerys/case-studies-img12.jpg", height: 276 },
+    { type: "video", src: "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/MeMate+x+Camerafix-vertical_1215-subs.mp4", poster: "https://memate-website.s3.ap-southeast-2.amazonaws.com/case-studies-gallerys/case-studies-img12.jpg", height: 276 ,slug: "/customer-stories/camera-fix"},
     { type: "image", src: "https://memate-website.s3.ap-southeast-2.amazonaws.com/case-studies-gallerys/case-studies-img15.jpg", height: 276 },
   ],
   [
@@ -44,8 +44,14 @@ const caseStudyColumns = [
 ];
 
 export default function CaseStudies() {
-  const galleryRef = useRef(null);
 
+const galleryRef = useRef(null);
+
+  const handleClick = (slug) => {
+    if (!slug) return;
+    window.location.href = slug;
+  };
+  
   useEffect(() => {
     const gallery = galleryRef.current;
 
@@ -60,17 +66,17 @@ export default function CaseStudies() {
     const clamp = (value, min, max) =>
       Math.min(max, Math.max(min, value));
 
-    // Target offsets for desktop, tablet and mobile.
-    const getColumnOffsets = () => {
+       const getColumnOffsets = () => {
       const width = window.innerWidth;
-      const count = columns.length;
 
+      // On mobile, we want a smooth curve where the middle columns 
+      // are pushed down more than the outer columns.
       if (width <= 380) {
-        return [0, 25, 0];
+        return [0, 40, 70, 85, 70, 40, 0]; 
       }
 
       if (width <= 600) {
-        return [0, 30, 30, 0];
+        return [0, 35, 60, 75, 60, 35, 0]; 
       }
 
       if (width <= 991) {
@@ -158,36 +164,40 @@ export default function CaseStudies() {
             key={columnIndex}
           >
             {column.map((item, index) => (
-              <div
-                className="case-study-card"
-                key={`${columnIndex}-${index}`}
-                style={{
-                  height: item.height,
-                }}
-              >
-                {item.type === "video" ? (
-                  <video
-                    src={item.src}
-                    poster={item.poster}
-                    autoPlay
-                    muted
-                    loop
-                    playsInline
-                    preload="metadata"
-                    disablePictureInPicture
-                    controls={false}
-                    controlsList="nodownload noplaybackrate nofullscreen noremoteplayback"
-                  >
-                    Your browser does not support video.
-                  </video>
-                ) : (
-                  <img
-                    src={item.src}
-                    alt={`MeMate case study ${columnIndex + 1}-${index + 1}`}
-                    loading="lazy"
-                  />
-                )}
-              </div>
+<div
+  className="case-study-card"
+  key={`${columnIndex}-${index}`}
+  style={{
+    height: item.height,
+    cursor: item.slug ? "pointer" : "default",
+  }}
+  onClick={() => {
+    if (item.slug) window.location.href = item.slug;
+  }}
+>
+  {item.type === "video" ? (
+    <video
+      src={item.src}
+      poster={item.poster}
+      autoPlay
+      muted
+      loop
+      playsInline
+      preload="metadata"
+      disablePictureInPicture
+      controls={false}
+      controlsList="nodownload noplaybackrate nofullscreen noremoteplayback"
+    >
+      Your browser does not support video.
+    </video>
+  ) : (
+    <img
+      src={item.src}
+      alt={`MeMate case study ${columnIndex + 1}-${index + 1}`}
+      loading="lazy"
+    />
+  )}
+</div>
             ))}
           </div>
         ))}

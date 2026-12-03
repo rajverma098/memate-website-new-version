@@ -12,7 +12,9 @@ const ZeroOfferOnboarding = () => {
   return (
     <div className="onboarding-section onboarding-section12" >
       <div className="onboarding-section-content">
+              <div className="onboarding-shadow"></div>
         <div className="offer-opt1">
+         
           <div className="sab-heading">
             <div className="h2HeadingHome"> We offer <span className="shadow">zero</span> fees for</div>
             <div className="headingSimmer">onboarding</div>
@@ -37,6 +39,7 @@ const ZeroOfferOnboarding = () => {
         
           
           </div>    
+         
          <InfiniteDualSlider />
         </div>
       </div>

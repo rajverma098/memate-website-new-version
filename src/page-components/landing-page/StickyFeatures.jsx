@@ -1,4 +1,3 @@
-
 import StickyFeaturesSection from "../../layout/features/StickyFeatures";
 import { HomeFeaturesData } from "../../layout/features/AllFeaturesData";
 
@@ -9,6 +8,7 @@ export default function LandingStickyFeatures() {
         title="meMate"
         subtitle="features"
         features={HomeFeaturesData}
+        mobileStickyTop={80}
       />
     </>
   );

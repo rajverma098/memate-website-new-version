@@ -62,7 +62,7 @@ const LandingPage = ({ postsLatest }) => {
           <CommonChallenges />  
           <HowItWork />   
           <LandingStickyFeatures />
-          <ZeroOfferOnboarding />  
+          <ZeroOfferOnboarding />    
           <SeamlessInegration />
           <BrandLogoSlide />     
           <CaseStudies />       

@@ -212,6 +212,7 @@ export default function InfiniteDualSlider() {
 
   return (
     <div className="bg_slider">
+      
       <div className="ui-grid">
         {/* Column 1 */}
         <div className="ui-col">

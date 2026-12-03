@@ -5,12 +5,6 @@ import "slick-carousel/slick/slick-theme.css";
 import "./style.css";
 import Link from 'next/link';
 import { LazyLoadImage } from "react-lazy-load-image-component";
-// import CustomerStoriesImage from "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/slider/img-camera-fix-min.jpg";
-// import customersoriesProImage from "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/slider/img-pro-min.jpg";
-// import customersoriesEliteImage from "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/slider/img-elite-min.jpg";
-// import customersoriesBoatImage from "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/slider/img-boat-min.jpg";
-// import customersoriesSortedImage from "https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/slider/img-sorted-min.jpg";
-
 
 const SliderStories = () => {
     const settings = {
@@ -79,13 +73,7 @@ const SliderStories = () => {
       
 
   return (
-    <div className="slider-container sliderSectionShadowl slider-containerF" id="slider-container" data-aos="fade-up"
-    data-aos-offset="50"
-    data-aos-delay="50"
-    data-aos-duration="3000"
-    data-aos-mirror="true"
-    data-aos-once="false"
-    data-aos-anchor-placement="top-bottom">
+    <div className="slider-container sliderSectionShadowl slider-containerF" id="slider-container">
       <Slider {...settings}>
         <div className="slider-item">
           <Link title="electronics repair business software example" href='/customer-stories/camera-fix'>
@@ -94,7 +82,6 @@ const SliderStories = () => {
                                 src="https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/slider/img-camera-fix-min.jpg"
                                 effect="blur" 
                               />
-          {/* <img src="https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/slider/img-camera-fix-min.jpg" alt="electronics repair business software example"/> */}
           </Link> 
           <div className="customerstoriesitem">
               <div className="category sequel_sans_roman_head">Camera Fix</div>
@@ -111,7 +98,6 @@ const SliderStories = () => {
                                 src="https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/slider/img-pro-min.jpg"
                                 effect="blur" 
                               />
-        {/* <img src="https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/slider/img-pro-min.jpg" alt="car wrap business management software"/> */}
         </Link> 
         <div className="customerstoriesitem">
               <div className="category sequel_sans_roman_head">PROvinyl</div>
@@ -128,7 +114,6 @@ const SliderStories = () => {
               src="https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/slider/img-elite-min.jpg"
               effect="blur" 
             />
-        {/* <img src="https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/slider/img-elite-min.jpg" alt="software for exclusive membership services"/> */}
         </Link> 
         <div className="customerstoriesitem">
               <div className="category sequel_sans_roman_head">Elite Life</div>
@@ -145,7 +130,6 @@ const SliderStories = () => {
               src="https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/slider/img-boat-min.jpg"
               effect="blur" 
             />
-        {/* <img src="https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/slider/img-boat-min.jpg" alt="marine service business software case study"/> */}
         </Link> 
         <div className="customerstoriesitem">
               <div className="category sequel_sans_roman_head">Boat Wizard</div>
@@ -162,7 +146,6 @@ const SliderStories = () => {
               src="https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/slider/img-sorted-min.jpg"
               effect="blur" 
             />
-        {/* <img src="https://memate-website.s3.ap-southeast-2.amazonaws.com/assets/slider/img-sorted-min.jpg" alt="photography business management software case study"/> */}
         </Link> 
         <div className="customerstoriesitem">
               <div className="category sequel_sans_roman_head">Sorted Media</div>

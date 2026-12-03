@@ -1,10 +1,7 @@
 import React from "react";
 import "./style.css";
-
 import SliderStories from "./center-mode";
 import Link from 'next/link';
-// import TronButton from "../../layout/hover-button/tourn-but";
-// import WhiteButton from "../../layout/hover-button/WhiteButton";
 import WhiteButtonWithoutGradient from "../../layout/hover-button/WhiteButtonWithoutGradient";
 import DarkMemateBlackBut from "@/layout/hover-button/DarkMemateBlackBut";
 
@@ -22,11 +19,7 @@ const SuccessStories = () => {
       buttonTextlight="Real Examples"
       showButton2={true}
     />
-        {/* <Link href='/customer-stories' className="nav-btn--get-started get-started-border-box navbar-link"><WhiteButtonWithoutGradient text="Real Examples" /></Link> */}
-        {/* 171 */}
       </div>
-       
-          {/* <Link to="/customer-stories"><button>All Stories</button></Link> */}
         </div>
         <SliderStories /> 
       </div>

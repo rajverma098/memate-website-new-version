@@ -9,7 +9,7 @@ import {
 import PricingModelCommon from "@/components/pricingmodelcommon";
 import AppWrapper from "../../components/AppWrapper";
 import SmoothScroll from "../granthelp/SmoothScroll";
-import StickyFeaturesSection from "../../layout/features/StickyFeatures";
+import StickyFeaturesSection from "../../layout/features/StickyFeatures"; 
 import { BusinessQuoteCalculatorData } from "../../layout/features/AllFeaturesData";
 
 const ORANGE_GRADIENT =
